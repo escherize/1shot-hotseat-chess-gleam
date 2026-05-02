@@ -1,0 +1,9 @@
+# Gleam build output
+build/
+*.beam
+erl_crash.dump
+
+# Editor
+.idea/
+.vscode/
+.DS_Store
